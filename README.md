@@ -115,6 +115,8 @@ melayani frontend Vite serta endpoint `/api/*`.
 
 - Production: https://tubescc-gules.vercel.app
 - [Laporan deployment dan screenshot](docs/LAPORAN_DEPLOYMENT_VERCEL.md)
+- [Laporan konfigurasi database Amazon RDS](docs/LAPORAN_DATABASE_RDS.md)
+- [Skrip Microsoft SQL Server](database/sqlserver/)
 
 Konfigurasi saat mengimpor repository ke Vercel:
 
