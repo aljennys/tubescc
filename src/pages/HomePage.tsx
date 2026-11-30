@@ -427,7 +427,11 @@ export function HomePage() {
               <Logo />
               <span>© Kopi Laju, 2026</span>
             </div>
-            <div className="flex gap-5">
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+              <span className="inline-flex items-center gap-1.5 font-bold text-forest">
+                <span className="size-1.5 rounded-full bg-lime" aria-hidden="true" />
+                GitHub × Vercel aktif
+              </span>
               <span>Kebijakan privasi</span>
               <span>Syarat penggunaan</span>
             </div>
