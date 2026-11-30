@@ -113,6 +113,9 @@ integrasi payment gateway production belum disertakan.
 Repository ini sudah dilengkapi `vercel.json` dan adapter Vercel Function untuk
 melayani frontend Vite serta endpoint `/api/*`.
 
+- Production: https://tubescc-gules.vercel.app
+- [Laporan deployment dan screenshot](docs/LAPORAN_DEPLOYMENT_VERCEL.md)
+
 Konfigurasi saat mengimpor repository ke Vercel:
 
 | Pengaturan | Nilai |
