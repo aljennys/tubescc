@@ -52,7 +52,10 @@ export function Footer() {
       <div className="border-t border-forest/10">
         <div className="page-shell flex flex-col gap-2 py-5 text-[10px] tracking-wide text-ink-muted sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 Kopi Laju. Prototype experience.</p>
-          <p>Dibuat untuk hari yang terus bergerak.</p>
+          <div className="flex items-center gap-2">
+            <span className="size-1.5 rounded-full bg-lime" aria-hidden="true" />
+            <p>Terhubung melalui GitHub × Vercel.</p>
+          </div>
         </div>
       </div>
     </footer>
