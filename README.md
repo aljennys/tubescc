@@ -107,3 +107,26 @@ npm run build
 
 QRIS masih berupa simulasi dan tidak menerima pembayaran nyata. Autentikasi dan
 integrasi payment gateway production belum disertakan.
+
+## Deployment Vercel
+
+Repository ini sudah dilengkapi `vercel.json` dan adapter Vercel Function untuk
+melayani frontend Vite serta endpoint `/api/*`.
+
+Konfigurasi saat mengimpor repository ke Vercel:
+
+| Pengaturan | Nilai |
+|---|---|
+| Framework Preset | Vite |
+| Root Directory | `./` |
+| Build Command | `npm run build` |
+| Output Directory | `dist` |
+| Install Command | `npm install` |
+
+Branch `main` menjadi production branch. Push berikutnya ke `main` akan memicu
+continuous deployment secara otomatis.
+
+Pada Vercel, SQLite ditempatkan di direktori sementara `/tmp` agar seluruh fitur
+dapat didemonstrasikan. Data dapat kembali ke seed ketika function mengalami
+cold start atau berpindah instance. Gunakan database eksternal seperti
+Turso/libSQL, Neon, atau Supabase jika membutuhkan persistensi production.

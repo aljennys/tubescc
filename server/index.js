@@ -279,11 +279,19 @@ async function route(request, response) {
   throw new ApiError(404, 'ROUTE_NOT_FOUND', 'Endpoint tidak ditemukan.')
 }
 
+export async function handleRequest(request, response) {
+  try {
+    await route(request, response)
+  } catch (error) {
+    sendError(response, error)
+  }
+}
+
 export const server = createServer((request, response) => {
-  void route(request, response).catch((error) => sendError(response, error))
+  void handleRequest(request, response)
 })
 
-if (process.env.NODE_ENV !== 'test') {
+if (process.env.NODE_ENV !== 'test' && process.env.VERCEL !== '1') {
   server.listen(port, host, () => {
     console.log(`Kopi Laju API berjalan di http://${host}:${port}`)
   })
